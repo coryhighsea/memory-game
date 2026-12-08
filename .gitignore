@@ -39,3 +39,15 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# editors / OS
+.idea/
+.vscode/*
+!.vscode/extensions.json
+Thumbs.db
+
+# bun
+.bun-debug.log*
+
+# local Claude Code settings
+.claude/settings.local.json
